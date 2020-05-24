@@ -1,3 +1,5 @@
+<pre>
+
 namespace Controllers;
 
 use Models\BlogModel;
@@ -99,3 +101,5 @@ class BlogController
         header('Location:'. $this->homeUrl);
     }
 }
+
+</pre>
