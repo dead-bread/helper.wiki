@@ -1,5 +1,4 @@
 <pre>
-<?php
 
 namespace Models;
 
@@ -125,5 +124,4 @@ class AlbumModel
         }
     }
 }
-
 </pre>
