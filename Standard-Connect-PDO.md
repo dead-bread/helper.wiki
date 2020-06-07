@@ -12,3 +12,9 @@ try {
     exit('Verbindung fehlgeschlagen');
 }
 </pre>
+
+For SQlite
+
+<pre>
+$pdo = new PDO('sqlite:/home/harry/sqlities/somedb.db');
+</pre>
