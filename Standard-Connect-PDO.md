@@ -13,7 +13,8 @@ try {
 }
 </pre>
 
-For SQlite
+Für SQLite (übergeordneter Ordner muss schreibbar für den Webserver sein)
+
 
 <pre>
 $pdo = new PDO('sqlite:/home/harry/sqlities/somedb.db');
