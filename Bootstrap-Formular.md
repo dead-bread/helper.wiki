@@ -2,7 +2,6 @@
 <div class="container">
     <div class="row">
         <div class="col-md-8">
-
             <form method="POST" name="add" id="add">
                 <div class="form-group row">
                     <label for="title" class="col-4 col-form-label">Titel</label>
@@ -24,4 +23,5 @@
             </form>
         </div>
     </div>
-</div>`````
+</div>
+`
