@@ -7,9 +7,8 @@ $options = [
 ];
 try {
     $pdo = new \PDO($dsn, "user", "password", $options);
-} catch (Exception $e) {
-    error_log($e->getMessage());
-    exit('Verbindung fehlgeschlagen');
+} catch (PDOException $e) {
+    echo 'Connection failed: ' . $e->getMessage();
 }
 </pre>
 
